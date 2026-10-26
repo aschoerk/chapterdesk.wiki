@@ -1,7 +1,5 @@
 # Delete and Restore Sections
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open a fresh story
 
 Start from a new story so there is a section to delete.

@@ -1,7 +1,5 @@
 # Read your story as a book
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open a story
 
 Open the seeded **Getting Started** story from the sidebar.

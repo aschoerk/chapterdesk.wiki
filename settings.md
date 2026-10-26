@@ -1,7 +1,5 @@
 # Settings: Appearance, Providers, Tasks and Prompts
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open the application
 
 Launch ChapterDesk.

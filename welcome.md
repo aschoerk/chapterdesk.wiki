@@ -1,0 +1,19 @@
+# Getting Started with ChapterDesk
+
+## Step 01: Open the application
+
+Launch ChapterDesk. The left **sidebar** lists your books (environments) and their **stories**.
+
+![Step 01](./screenshots/manual-welcome/step-01.png)
+
+## Step 02: Open a story
+
+Click a story in the sidebar. Its **sections** (directions and chapters) unfold in the tree.
+
+![Step 02](./screenshots/manual-welcome/step-02.png)
+
+## Step 03: Read the story
+
+Scroll through the sections. The **navigation bar** at the bottom takes you to any section of the current continuation.
+
+![Step 03](./screenshots/manual-welcome/step-03.png)

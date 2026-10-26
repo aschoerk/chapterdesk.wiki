@@ -1,7 +1,5 @@
 # Books (Environments) and moving stories
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open the Environments page
 
 Use the **Environments** link in the top navigation. Environments are your books; each groups stories that belong together.

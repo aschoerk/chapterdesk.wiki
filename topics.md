@@ -1,7 +1,5 @@
 # Organize with topics
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open the Topics page
 
 Use the **Topics** link in the top navigation. Topics group environments (books) and personas.

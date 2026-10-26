@@ -1,7 +1,5 @@
 # Personas
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open the Personas page
 
 Use the **Personas** link in the top navigation. Personas are writing voices / narrators you can attach to environments.

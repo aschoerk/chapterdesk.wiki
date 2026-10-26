@@ -1,7 +1,5 @@
 # Write Your First Chapter
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open the application
 
 Launch ChapterDesk. Your books and stories are listed in the left sidebar.

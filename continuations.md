@@ -1,7 +1,5 @@
 # Continuations and the navigation bar
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open a story
 
 Open the seeded **Getting Started** story.

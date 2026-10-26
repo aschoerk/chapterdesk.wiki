@@ -1,7 +1,5 @@
 # Illustrate your chapters
 
-> Auto-generated on 2026-10-26
-
 ## Step 01: Open a story
 
 Create a fresh story and ask a direction. The mock model writes a short chapter.
