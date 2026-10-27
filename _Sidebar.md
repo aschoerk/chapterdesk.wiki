@@ -26,3 +26,4 @@
 
 **Videos**
 - [Provider Model Setup gifs](https://github.com/aschoerk/chapterdesk/wiki/Provider-Model-Setup-gifs)
+- [Chapter Headings and Elaboration](https://github.com/aschoerk/chapterdesk/wiki/Chapter-Headings-and-Elaboration)
