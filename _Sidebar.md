@@ -23,3 +23,6 @@
 - [FAQ](faq)
 - [Privacy](privacy)
 - [UX Playbooks](ChapterDesk-UX-Playbooks)
+
+**Videos**
+- [Provider Model Setup gifs]
