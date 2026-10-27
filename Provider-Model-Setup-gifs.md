@@ -1,4 +1,5 @@
-<html><head><style type="text/css">br {mso-data-placement:same-cell;}</style></head><body>
+<html><head><style type="text/css">br {mso-data-placement:same-cell;}</style></head>
+<body>
 Time | Caption
 -- | --
 0:00–0:03 | Welcome to ChapterDesk — local writing studio for scene-by-scene stories
