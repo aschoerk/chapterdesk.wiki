@@ -25,4 +25,4 @@
 - [UX Playbooks](ChapterDesk-UX-Playbooks)
 
 **Videos**
-- [Provider Model Setup gifs]
+- [Provider Model Setup gifs](https://github.com/aschoerk/chapterdesk/wiki/Provider-Model-Setup-gifs)
