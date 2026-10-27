@@ -5,7 +5,8 @@ How to turn a short theme into a chapter outline, then expand selected chapters 
 
 ## 1. Generate chapter headings
 
-![Generate chapter headings](<img width="960" height="542" alt="18chapterheadings" src="https://github.com/user-attachments/assets/02847054-5809-488a-ace6-249351b006bf" />)
+![Generate chapter headings]
+<img width="960" height="542" alt="18chapterheadings" src="https://github.com/user-attachments/assets/02847054-5809-488a-ace6-249351b006bf" />
 
 | Time | Caption |
 |------|---------|
