@@ -8,9 +8,8 @@ Time | Caption
 0:12–0:14 | Testing the connection…
 0:14–0:16 | Connection successful — fetching available models
 
-</body></html>
 <img width="960" height="542" alt="11initwizard-till-defaultmodel" src="https://github.com/user-attachments/assets/6b32c483-0bc9-45fc-b0ad-e885b16ae919" />
-<html><head><style type="text/css">br {mso-data-placement:same-cell;}</style></head><body>
+
 Time | Caption
 -- | --
 0:00–0:02 | Choose your default writing model
@@ -19,5 +18,5 @@ Time | Caption
 0:06–0:08 | Setup complete — start writing from the sidebar
 0:08–0:09 | ChapterDesk is ready
 
-</body></html>
 <img width="960" height="542" alt="12model-selection-wizard-end" src="https://github.com/user-attachments/assets/3093a45c-7fde-47e4-81d8-e92a79889ef7" />
+</body></html>
