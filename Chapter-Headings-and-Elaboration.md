@@ -32,12 +32,8 @@ The model produces a structured list of chapter headings and short descriptions 
 
 Each chapter is expanded using only the material that belongs to that chapter. You can specify which characters’ viewpoints to use and later continue, rewrite, or switch perspectives.
 
-![Elaborate chapters](https://git
-<img width="960" height="542" alt="19elab1" src="https://github.com/user-attachments/assets/051b9b30-68b3-414b-8250-f6ca6f42133c" />
-<img width="960" height="542" alt="20elab2" src="https://github.com/user-attachments/assets/da879e33-c878-40f5-9e1f-d5b1081a8bd2" />
-<img width="960" height="542" alt="21elab2" src="https://github.com/user-attachments/assets/cecf67c1-11bf-4457-8513-282cf6b365b4" />
-<img width="960" height="542" alt="22elab3" src="https://github.com/user-attachments/assets/d3653b38-be8d-4572-8de7-63b858766891" />
-hub.com/aschoerk/chapterdesk/raw/main/docs/gifs/elaborate-chapters.gif)
+![Elaborate chapters](https://github.com/user-attachments/assets/3400d798-5f61-4f77-b1bc-d0632b2fdc67)
+
 
 ---
 
