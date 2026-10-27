@@ -23,8 +23,3 @@
 - [FAQ](faq)
 - [Privacy](privacy)
 - [UX Playbooks](ChapterDesk-UX-Playbooks)
-
-**Videos**
-- [Provider Model Setup gifs](https://github.com/aschoerk/chapterdesk/wiki/Provider-Model-Setup-gifs)
-- [Chapter Headings and Elaboration](https://github.com/aschoerk/chapterdesk/wiki/Chapter-Headings-and-Elaboration)
-- [Create a Topic, Environment and Story](https://github.com/aschoerk/chapterdesk/wiki/Create-a-Topic,-Environment-and-Story)
