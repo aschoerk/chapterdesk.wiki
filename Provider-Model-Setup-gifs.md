@@ -17,6 +17,8 @@ Short clips showing the first-run wizard: connecting a provider and choosing a d
 
 ## 2. Choose default model & finish
 
+<img width="960" height="542" alt="11initwizard-till-defaultmodel" src="https://github.com/user-attachments/assets/3519531e-8925-4be3-8bea-29cfe4bc0d2a" />
+
 ![Choose model](https://github.com/aschoerk/chapterdesk/raw/main/docs/gifs/model-setup.gif)
 
 | Time | Caption |
