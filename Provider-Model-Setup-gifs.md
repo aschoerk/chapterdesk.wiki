@@ -4,7 +4,7 @@ Short clips showing the first-run wizard: connecting a provider and choosing a d
 
 ## 1. Connect a provider (OpenRouter example)
 
-![Connect provider](https://github.com/aschoerk/chapterdesk/raw/main/docs/gifs/provider-setup.gif)
+<img width="960" height="542" alt="11initwizard-till-defaultmodel" src="https://github.com/user-attachments/assets/3519531e-8925-4be3-8bea-29cfe4bc0d2a" />
 
 | Time | Caption |
 |------|---------|
@@ -17,9 +17,9 @@ Short clips showing the first-run wizard: connecting a provider and choosing a d
 
 ## 2. Choose default model & finish
 
-<img width="960" height="542" alt="11initwizard-till-defaultmodel" src="https://github.com/user-attachments/assets/3519531e-8925-4be3-8bea-29cfe4bc0d2a" />
 
-![Choose model](https://github.com/aschoerk/chapterdesk/raw/main/docs/gifs/model-setup.gif)
+<img width="960" height="542" alt="12model-selection-wizard-end" src="https://github.com/user-attachments/assets/753c3dbf-d400-4a37-a195-4c3d65410818" />
+
 
 | Time | Caption |
 |------|---------|
